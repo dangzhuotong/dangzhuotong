@@ -5,22 +5,26 @@
 <p align="center">
   <a href="mailto:353199054@qq.com"><img src="https://img.shields.io/badge/Mail-353199054%40qq.com-F0F4F2?style=flat-square&logo=minutemailer&logoColor=789282" alt="Email"/></a>
   <a href="https://dangzhuotong.github.io/"><img src="https://img.shields.io/badge/Home-dangzhuotong.github.io-F0F4F2?style=flat-square&logo=githubpages&logoColor=789282" alt="Home"/></a>
-  <a href="https://yibz.netlify.app/"><img src="https://img.shields.io/badge/Blog-My_Space-F0F4F2?style=flat-square&logo=astro&logoColor=789282" alt="Blog"/></a>
+  <a href="https://x.com/dangzhuotong"><img src="https://img.shields.io/badge/X-@dangzhuotong-F0F4F2?style=flat-square&logo=x&logoColor=789282" alt="X"/></a>
 </p>
 
 </div>
 
 > 🌿 **"Walk at your own pace."**  
-> 你好，我是卓橦（橦云 Tongyun），独立开发者，平时和一队 AI Agent 一起做产品。  
-> 现在我写代码的方式是：自己想清楚要什么、定好验收标准，再让一群 AI Agent 分工去写、去测、去部署。这里放我做出来的东西。
+> 你好，我是卓橦。卓然而立，橦木自安。  
+> Java 开发，正在转向 AI 应用开发。下班和一队 AI Agent 一起做本地优先的小工具，也在这里记录实践、翻车与思考。
 
 ### 🛠 在做的 / Building
 
 | 项目 | 是什么 |
 |---|---|
-| [🏡 个人主页](https://dangzhuotong.github.io/) | 我的个人站：橦云系列作品和折腾记录都放在这里 |
-| [🍃 橦云手帐](https://github.com/dangzhuotong/tongyun-planner) | 本地优先的 AI 手帐式桌面 App：四象限待办、番茄钟、翻页日记，坚果云同步，支持 Windows / macOS / Linux |
-| [🧰 TongSkills](https://github.com/dangzhuotong/tongyun-skills) | 给 AI Agent 用的技能包（Agent Skills 格式），Cursor、Codex、Claude 都能装：出图、做封面、去 AI 味改写、Git 多平台推送、安全读写 MySQL |
+| [🍃 橦云手帐](https://github.com/dangzhuotong/tongyun-planner) | 长期在做的开源桌面手帐：四象限待办、翻页日记、番茄钟，数据默认只在本机，可选 WebDAV / 坚果云同步。Windows / macOS / Linux |
+| [🏡 个人主页](https://dangzhuotong.github.io/) | 橦云系列作品和一人团队的公开记录 |
+| [🧰 本地开发机](https://github.com/dangzhuotong/tongyun-dev) | 把本机项目登记到一处，一键启停、看状态和日志 |
+| [🗂 桌面 Git](https://github.com/dangzhuotong/tongyun-git) | 独立的 Git 窗口：改动、按行暂存、分支和推拉，提交说明可选用本机配置的模型起稿 |
+| [🔌 橦云接口](https://github.com/dangzhuotong/tongyun-api) | 本地优先的 API 调试桌面端，接口以纯文本进仓库 |
+
+技能库目前是自用，不对外开放安装；介绍见 [个人站技能页](https://dangzhuotong.github.io/products/tongyun-skills.html)。
 
 ### 🤖 怎么干活 / How I work
 
@@ -42,5 +46,4 @@
 
 <div align="center">
   <p>🌱 Thanks for dropping by. Have a wonderful day.</p>
-  <img src="https://img.shields.io/badge/Thanks-for%20dropping%20by-F0F4F2?style=flat-square&color=789282" alt="views" />
 </div>
